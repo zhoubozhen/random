@@ -2,20 +2,31 @@ Host einstein
   HostName einstein.bioen.illinois.edu
   User bozhen2
 
+Host wk03
+    HostName anastasio-wk-03.bioen.illinois.edu
+    User bozhen2
+    IdentityFile ~/.ssh/id_ed25519
+
+Host anastasio-s3
+    HostName 10.27.134.2
+    User wg-bzhou
+    IdentityFile ~/.ssh/id_ed25519
+
+Host anastasio-8
+    HostName 10.27.134.3
+    User wg-bzhou
+    IdentityFile ~/.ssh/id_ed25519
+
+Host anastasio-c03
+    HostName 10.27.134.4
+    User wg-bzhou
+    IdentityFile ~/.ssh/id_ed25519
+
 Host wk04
     HostName anastasio-wk-04.bioen.illinois.edu
     User bozhen2
     IdentityFile ~/.ssh/id_ed25519
     IdentitiesOnly yes
-
-Host tesla
-  HostName tesla.bioen.illinois.edu
-  User bozhen2
-
-Host wk03
-    HostName anastasio-wk-03.bioen.illinois.edu
-    User bozhen2
-    IdentityFile ~/.ssh/id_ed25519
 
 Host a8 
     HostName anastasio8.bioen.illinois.edu
